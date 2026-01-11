@@ -1,0 +1,6 @@
+@AdvocateBooking_HostAddress = http://localhost:5190
+
+GET {{AdvocateBooking_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
